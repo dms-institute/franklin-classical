@@ -1,0 +1,4198 @@
+{
+  "analysis": null,
+  "assembly": {
+    "allowed_contacts": [],
+    "constraint_records": [],
+    "description": "Agent-authored free-standing articulated envelope via public IR. Geometry/DoF only; no locomotion, balance, or fabricability claim.",
+    "free_standing": true,
+    "id": "basic_humanoid_envelope",
+    "instances": [
+      {
+        "instance_id": "pelvis",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.pelvis",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Pelvis",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "pelvis",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "to_torso",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.06
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_left_thigh",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.09,
+                  0.0,
+                  -0.06
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_right_thigh",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.09,
+                  0.0,
+                  -0.06
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.3,
+                0.18,
+                0.12
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": {
+          "position_m": [
+            0.0,
+            0.0,
+            0.93
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "torso",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.torso",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Torso",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "torso",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_pelvis",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.21
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_neck",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.21
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_left_upper_arm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.15,
+                  0.0,
+                  0.14
+                ],
+                "rotation_euler_xyz_rad": [
+                  -3.141592653589793,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_right_upper_arm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.15,
+                  0.0,
+                  0.14
+                ],
+                "rotation_euler_xyz_rad": [
+                  -0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.3,
+                0.16,
+                0.42
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "neck",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.neck",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Neck",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "neck",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_torso",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_head",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.09,
+                0.1
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "head",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.head",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Head",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "head",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_neck",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.11
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.18,
+                0.16,
+                0.22
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "left_thigh",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.left_thigh",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Left Thigh",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "left_thigh",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_pelvis",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.2
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_left_shin",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.2
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.1,
+                0.11,
+                0.4
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "left_shin",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.left_shin",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Left Shin",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "left_shin",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_left_thigh",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.195
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_left_foot",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.195
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.1,
+                0.39
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "left_foot",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.left_foot",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Left Foot",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "left_foot",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_left_shin",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.08,
+                  0.035
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.11,
+                0.25,
+                0.07
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "left_upper_arm",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.left_upper_arm",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Left Upper Arm",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "left_upper_arm",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_torso",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.155,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_left_forearm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.155,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -3.141592653589793,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.31,
+                0.085,
+                0.085
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "left_forearm",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.left_forearm",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Left Forearm",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "left_forearm",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_left_upper_arm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.14,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_left_palm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.14,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -3.141592653589793,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.28,
+                0.075,
+                0.075
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "left_palm",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.left_palm",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Left Palm",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "left_palm",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_left_forearm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.08,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.16,
+                0.04,
+                0.18
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "right_thigh",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.right_thigh",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Right Thigh",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "right_thigh",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_pelvis",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.2
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_right_shin",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.2
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.1,
+                0.11,
+                0.4
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "right_shin",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.right_shin",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Right Shin",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "right_shin",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_right_thigh",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.195
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_right_foot",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.195
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.1,
+                0.39
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "right_foot",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.right_foot",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Right Foot",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "right_foot",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_right_shin",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.08,
+                  0.035
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.11,
+                0.25,
+                0.07
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "right_upper_arm",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.right_upper_arm",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Right Upper Arm",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "right_upper_arm",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_torso",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.155,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_right_forearm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.155,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.31,
+                0.085,
+                0.085
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "right_forearm",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.right_forearm",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Right Forearm",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "right_forearm",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_right_upper_arm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.14,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_right_palm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.14,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.28,
+                0.075,
+                0.075
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "right_palm",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "basic_humanoid_envelope.right_palm",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Right Palm",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "right_palm",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "from_right_forearm",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.08,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#AAB4C0",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.16,
+                0.04,
+                0.18
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_hip",
+        "nested_assembly": null,
+        "part": {
+          "category": "actuation",
+          "id": "stepper_nema17",
+          "mass_kg": null,
+          "material": "electrical steel",
+          "name": "NEMA17 stepper motor, 48 mm body",
+          "parameters": {
+            "body_length_m": 0.048,
+            "bolt": 0.031,
+            "boss_d": 0.022,
+            "builder": "stepper_motor",
+            "continuous_torque_nm": null,
+            "continuous_torque_status": "missing",
+            "display_geometry": "primitives",
+            "electrical": {
+              "current_a": 1.5,
+              "needs_driver": true,
+              "role": "load",
+              "voltage_v": 24.0
+            },
+            "frame": "NEMA17",
+            "frame_size_m": 0.0423,
+            "holding_nm": 0.45,
+            "order_as": "NEMA17 mounting, 31.0 mm bolt circle",
+            "procurement": "standard",
+            "shaft_d": 0.005,
+            "shaft_l": 0.024
+          },
+          "ports": [
+            {
+              "designation": "NEMA17",
+              "id": "mount",
+              "kind": "bolt_pattern",
+              "parameters": {
+                "pilot_diameter_m": 0.022,
+                "square_spacing_m": 0.031,
+                "thread": "M3"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "5.00 mm",
+              "id": "shaft",
+              "kind": "shaft",
+              "parameters": {
+                "diameter_m": 0.005,
+                "fit": "H7/k6"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "4-wire bipolar",
+              "id": "leads",
+              "kind": "power_in",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.02115,
+                  -0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E3439",
+              "height_m": 0.03936,
+              "inner_radius_m": null,
+              "material": "electrical steel",
+              "radius_m": 0.02289259503618413,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 8,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.39269908169872414
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#1A1D20",
+              "height_m": 0.006768,
+              "inner_radius_m": null,
+              "material": "nylon",
+              "radius_m": 0.0031724999999999995,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 12,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0116325,
+                  0.0,
+                  -0.027384
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.011,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.025
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#9AA3AD",
+              "height_m": 0.024,
+              "inner_radius_m": null,
+              "material": "carbon steel",
+              "radius_m": 0.0025,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 18,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.038000000000000006
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "NEMA17 mounting, 31.0 mm bolt circle"
+        },
+        "world_transform": {
+          "position_m": [
+            0.4,
+            0.0,
+            0.5
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "motor_knee",
+        "nested_assembly": null,
+        "part": {
+          "category": "actuation",
+          "id": "stepper_nema17",
+          "mass_kg": null,
+          "material": "electrical steel",
+          "name": "NEMA17 stepper motor, 48 mm body",
+          "parameters": {
+            "body_length_m": 0.048,
+            "bolt": 0.031,
+            "boss_d": 0.022,
+            "builder": "stepper_motor",
+            "continuous_torque_nm": null,
+            "continuous_torque_status": "missing",
+            "display_geometry": "primitives",
+            "electrical": {
+              "current_a": 1.5,
+              "needs_driver": true,
+              "role": "load",
+              "voltage_v": 24.0
+            },
+            "frame": "NEMA17",
+            "frame_size_m": 0.0423,
+            "holding_nm": 0.45,
+            "order_as": "NEMA17 mounting, 31.0 mm bolt circle",
+            "procurement": "standard",
+            "shaft_d": 0.005,
+            "shaft_l": 0.024
+          },
+          "ports": [
+            {
+              "designation": "NEMA17",
+              "id": "mount",
+              "kind": "bolt_pattern",
+              "parameters": {
+                "pilot_diameter_m": 0.022,
+                "square_spacing_m": 0.031,
+                "thread": "M3"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "5.00 mm",
+              "id": "shaft",
+              "kind": "shaft",
+              "parameters": {
+                "diameter_m": 0.005,
+                "fit": "H7/k6"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "4-wire bipolar",
+              "id": "leads",
+              "kind": "power_in",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.02115,
+                  -0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E3439",
+              "height_m": 0.03936,
+              "inner_radius_m": null,
+              "material": "electrical steel",
+              "radius_m": 0.02289259503618413,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 8,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.39269908169872414
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#1A1D20",
+              "height_m": 0.006768,
+              "inner_radius_m": null,
+              "material": "nylon",
+              "radius_m": 0.0031724999999999995,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 12,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0116325,
+                  0.0,
+                  -0.027384
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.011,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.025
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#9AA3AD",
+              "height_m": 0.024,
+              "inner_radius_m": null,
+              "material": "carbon steel",
+              "radius_m": 0.0025,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 18,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.038000000000000006
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "NEMA17 mounting, 31.0 mm bolt circle"
+        },
+        "world_transform": {
+          "position_m": [
+            0.45,
+            0.0,
+            0.5
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "motor_shoulder",
+        "nested_assembly": null,
+        "part": {
+          "category": "actuation",
+          "id": "stepper_nema17",
+          "mass_kg": null,
+          "material": "electrical steel",
+          "name": "NEMA17 stepper motor, 48 mm body",
+          "parameters": {
+            "body_length_m": 0.048,
+            "bolt": 0.031,
+            "boss_d": 0.022,
+            "builder": "stepper_motor",
+            "continuous_torque_nm": null,
+            "continuous_torque_status": "missing",
+            "display_geometry": "primitives",
+            "electrical": {
+              "current_a": 1.5,
+              "needs_driver": true,
+              "role": "load",
+              "voltage_v": 24.0
+            },
+            "frame": "NEMA17",
+            "frame_size_m": 0.0423,
+            "holding_nm": 0.45,
+            "order_as": "NEMA17 mounting, 31.0 mm bolt circle",
+            "procurement": "standard",
+            "shaft_d": 0.005,
+            "shaft_l": 0.024
+          },
+          "ports": [
+            {
+              "designation": "NEMA17",
+              "id": "mount",
+              "kind": "bolt_pattern",
+              "parameters": {
+                "pilot_diameter_m": 0.022,
+                "square_spacing_m": 0.031,
+                "thread": "M3"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "5.00 mm",
+              "id": "shaft",
+              "kind": "shaft",
+              "parameters": {
+                "diameter_m": 0.005,
+                "fit": "H7/k6"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "4-wire bipolar",
+              "id": "leads",
+              "kind": "power_in",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.02115,
+                  -0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E3439",
+              "height_m": 0.03936,
+              "inner_radius_m": null,
+              "material": "electrical steel",
+              "radius_m": 0.02289259503618413,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 8,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.39269908169872414
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#1A1D20",
+              "height_m": 0.006768,
+              "inner_radius_m": null,
+              "material": "nylon",
+              "radius_m": 0.0031724999999999995,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 12,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0116325,
+                  0.0,
+                  -0.027384
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.011,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.025
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#9AA3AD",
+              "height_m": 0.024,
+              "inner_radius_m": null,
+              "material": "carbon steel",
+              "radius_m": 0.0025,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 18,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.038000000000000006
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "NEMA17 mounting, 31.0 mm bolt circle"
+        },
+        "world_transform": {
+          "position_m": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "motor_elbow",
+        "nested_assembly": null,
+        "part": {
+          "category": "actuation",
+          "id": "stepper_nema17",
+          "mass_kg": null,
+          "material": "electrical steel",
+          "name": "NEMA17 stepper motor, 48 mm body",
+          "parameters": {
+            "body_length_m": 0.048,
+            "bolt": 0.031,
+            "boss_d": 0.022,
+            "builder": "stepper_motor",
+            "continuous_torque_nm": null,
+            "continuous_torque_status": "missing",
+            "display_geometry": "primitives",
+            "electrical": {
+              "current_a": 1.5,
+              "needs_driver": true,
+              "role": "load",
+              "voltage_v": 24.0
+            },
+            "frame": "NEMA17",
+            "frame_size_m": 0.0423,
+            "holding_nm": 0.45,
+            "order_as": "NEMA17 mounting, 31.0 mm bolt circle",
+            "procurement": "standard",
+            "shaft_d": 0.005,
+            "shaft_l": 0.024
+          },
+          "ports": [
+            {
+              "designation": "NEMA17",
+              "id": "mount",
+              "kind": "bolt_pattern",
+              "parameters": {
+                "pilot_diameter_m": 0.022,
+                "square_spacing_m": 0.031,
+                "thread": "M3"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "5.00 mm",
+              "id": "shaft",
+              "kind": "shaft",
+              "parameters": {
+                "diameter_m": 0.005,
+                "fit": "H7/k6"
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "4-wire bipolar",
+              "id": "leads",
+              "kind": "power_in",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.02115,
+                  -0.024
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E3439",
+              "height_m": 0.03936,
+              "inner_radius_m": null,
+              "material": "electrical steel",
+              "radius_m": 0.02289259503618413,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 8,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.39269908169872414
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.0423,
+                0.0423,
+                0.00432
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.021840000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#1A1D20",
+              "height_m": 0.006768,
+              "inner_radius_m": null,
+              "material": "nylon",
+              "radius_m": 0.0031724999999999995,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 12,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0116325,
+                  0.0,
+                  -0.027384
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.011,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.025
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#9AA3AD",
+              "height_m": 0.024,
+              "inner_radius_m": null,
+              "material": "carbon steel",
+              "radius_m": 0.0025,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 18,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.038000000000000006
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  -0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#8E959D",
+              "height_m": 0.0024000000000000002,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": 0.0023265,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 10,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0155,
+                  0.0155,
+                  0.0252
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "NEMA17 mounting, 31.0 mm bolt circle"
+        },
+        "world_transform": {
+          "position_m": [
+            0.55,
+            0.0,
+            0.5
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "mates": [
+      {
+        "child": "torso",
+        "child_port": "from_pelvis",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "pelvis",
+        "parent_port": "to_torso",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "neck",
+        "child_port": "from_torso",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "to_neck",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "head",
+        "child_port": "from_neck",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "neck",
+        "parent_port": "to_head",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "left_thigh",
+        "child_port": "from_pelvis",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "pelvis",
+        "parent_port": "to_left_thigh",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "left_shin",
+        "child_port": "from_left_thigh",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "left_thigh",
+        "parent_port": "to_left_shin",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "left_foot",
+        "child_port": "from_left_shin",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "left_shin",
+        "parent_port": "to_left_foot",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "left_upper_arm",
+        "child_port": "from_torso",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "to_left_upper_arm",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "left_forearm",
+        "child_port": "from_left_upper_arm",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "left_upper_arm",
+        "parent_port": "to_left_forearm",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "left_palm",
+        "child_port": "from_left_forearm",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "left_forearm",
+        "parent_port": "to_left_palm",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "right_thigh",
+        "child_port": "from_pelvis",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "pelvis",
+        "parent_port": "to_right_thigh",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "right_shin",
+        "child_port": "from_right_thigh",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "right_thigh",
+        "parent_port": "to_right_shin",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "right_foot",
+        "child_port": "from_right_shin",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "right_shin",
+        "parent_port": "to_right_foot",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "right_upper_arm",
+        "child_port": "from_torso",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "to_right_upper_arm",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "right_forearm",
+        "child_port": "from_right_upper_arm",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "right_upper_arm",
+        "parent_port": "to_right_forearm",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "right_palm",
+        "child_port": "from_right_forearm",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.25,
+          1.25
+        ],
+        "offset_m": 0.0,
+        "parent": "right_forearm",
+        "parent_port": "to_right_palm",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "name": "Basic humanoid envelope",
+    "parameter_records": {
+      "articulated_structure": {
+        "closure_analysis_status": "not_applicable",
+        "compiler": "physical_agent.hardware.articulated_structure",
+        "compiler_status": "deterministic",
+        "geometry_status": "parametric_envelope",
+        "joint_records": [
+          {
+            "child": "torso",
+            "child_site": "from_pelvis",
+            "id": "j_pelvis_torso",
+            "parent": "pelvis",
+            "parent_site": "to_torso",
+            "role": "tree"
+          },
+          {
+            "child": "neck",
+            "child_site": "from_torso",
+            "id": "j_torso_neck",
+            "parent": "torso",
+            "parent_site": "to_neck",
+            "role": "tree"
+          },
+          {
+            "child": "head",
+            "child_site": "from_neck",
+            "id": "j_neck_head",
+            "parent": "neck",
+            "parent_site": "to_head",
+            "role": "tree"
+          },
+          {
+            "child": "left_thigh",
+            "child_site": "from_pelvis",
+            "id": "j_pelvis_left_thigh",
+            "parent": "pelvis",
+            "parent_site": "to_left_thigh",
+            "role": "tree"
+          },
+          {
+            "child": "left_shin",
+            "child_site": "from_left_thigh",
+            "id": "j_left_thigh_left_shin",
+            "parent": "left_thigh",
+            "parent_site": "to_left_shin",
+            "role": "tree"
+          },
+          {
+            "child": "left_foot",
+            "child_site": "from_left_shin",
+            "id": "j_left_shin_left_foot",
+            "parent": "left_shin",
+            "parent_site": "to_left_foot",
+            "role": "tree"
+          },
+          {
+            "child": "left_upper_arm",
+            "child_site": "from_torso",
+            "id": "j_torso_left_upper_arm",
+            "parent": "torso",
+            "parent_site": "to_left_upper_arm",
+            "role": "tree"
+          },
+          {
+            "child": "left_forearm",
+            "child_site": "from_left_upper_arm",
+            "id": "j_left_upper_arm_left_forearm",
+            "parent": "left_upper_arm",
+            "parent_site": "to_left_forearm",
+            "role": "tree"
+          },
+          {
+            "child": "left_palm",
+            "child_site": "from_left_forearm",
+            "id": "j_left_forearm_left_palm",
+            "parent": "left_forearm",
+            "parent_site": "to_left_palm",
+            "role": "tree"
+          },
+          {
+            "child": "right_thigh",
+            "child_site": "from_pelvis",
+            "id": "j_pelvis_right_thigh",
+            "parent": "pelvis",
+            "parent_site": "to_right_thigh",
+            "role": "tree"
+          },
+          {
+            "child": "right_shin",
+            "child_site": "from_right_thigh",
+            "id": "j_right_thigh_right_shin",
+            "parent": "right_thigh",
+            "parent_site": "to_right_shin",
+            "role": "tree"
+          },
+          {
+            "child": "right_foot",
+            "child_site": "from_right_shin",
+            "id": "j_right_shin_right_foot",
+            "parent": "right_shin",
+            "parent_site": "to_right_foot",
+            "role": "tree"
+          },
+          {
+            "child": "right_upper_arm",
+            "child_site": "from_torso",
+            "id": "j_torso_right_upper_arm",
+            "parent": "torso",
+            "parent_site": "to_right_upper_arm",
+            "role": "tree"
+          },
+          {
+            "child": "right_forearm",
+            "child_site": "from_right_upper_arm",
+            "id": "j_right_upper_arm_right_forearm",
+            "parent": "right_upper_arm",
+            "parent_site": "to_right_forearm",
+            "role": "tree"
+          },
+          {
+            "child": "right_palm",
+            "child_site": "from_right_forearm",
+            "id": "j_right_forearm_right_palm",
+            "parent": "right_forearm",
+            "parent_site": "to_right_palm",
+            "role": "tree"
+          }
+        ],
+        "root_link": "pelvis",
+        "schema_version": "1.0",
+        "source_units": {
+          "angle": "rad",
+          "length": "m",
+          "mass": "kg"
+        },
+        "specification_sha256": "81a509690577d6a41aeeee3f283226a2fef77a7dd52bb4134726439f795fb230",
+        "structural_analysis_status": "not_run"
+      },
+      "drives": [
+        {
+          "acceleration": 0.0,
+          "actuation_program_id": null,
+          "binding_id": null,
+          "continuous_reference": "motor",
+          "continuous_torque_nm": null,
+          "continuous_torque_status": "missing",
+          "coulomb_friction": 0.0,
+          "duty_cycle": 1.0,
+          "efficiency": 0.7,
+          "effort_limit": null,
+          "joint": "j_pelvis_left_thigh",
+          "lead_m": 0.0,
+          "linear_m_per_motor_rad": 0.0,
+          "motor": "motor_hip",
+          "position_gain": null,
+          "pulley_pitch_diameter_m": 0.0,
+          "rated_torque_nm": null,
+          "rated_torque_status": "missing",
+          "ratio": 40.0,
+          "reflected_inertia": 0.0,
+          "series_damping": null,
+          "series_stiffness": null,
+          "speed_derating": 1.0,
+          "torque_speed_curve": [],
+          "transmission": "direct",
+          "viscous_friction": 0.0
+        },
+        {
+          "acceleration": 0.0,
+          "actuation_program_id": null,
+          "binding_id": null,
+          "continuous_reference": "motor",
+          "continuous_torque_nm": null,
+          "continuous_torque_status": "missing",
+          "coulomb_friction": 0.0,
+          "duty_cycle": 1.0,
+          "efficiency": 0.7,
+          "effort_limit": null,
+          "joint": "j_left_thigh_left_shin",
+          "lead_m": 0.0,
+          "linear_m_per_motor_rad": 0.0,
+          "motor": "motor_knee",
+          "position_gain": null,
+          "pulley_pitch_diameter_m": 0.0,
+          "rated_torque_nm": null,
+          "rated_torque_status": "missing",
+          "ratio": 40.0,
+          "reflected_inertia": 0.0,
+          "series_damping": null,
+          "series_stiffness": null,
+          "speed_derating": 1.0,
+          "torque_speed_curve": [],
+          "transmission": "direct",
+          "viscous_friction": 0.0
+        },
+        {
+          "acceleration": 0.0,
+          "actuation_program_id": null,
+          "binding_id": null,
+          "continuous_reference": "motor",
+          "continuous_torque_nm": null,
+          "continuous_torque_status": "missing",
+          "coulomb_friction": 0.0,
+          "duty_cycle": 1.0,
+          "efficiency": 0.7,
+          "effort_limit": null,
+          "joint": "j_torso_left_upper_arm",
+          "lead_m": 0.0,
+          "linear_m_per_motor_rad": 0.0,
+          "motor": "motor_shoulder",
+          "position_gain": null,
+          "pulley_pitch_diameter_m": 0.0,
+          "rated_torque_nm": null,
+          "rated_torque_status": "missing",
+          "ratio": 40.0,
+          "reflected_inertia": 0.0,
+          "series_damping": null,
+          "series_stiffness": null,
+          "speed_derating": 1.0,
+          "torque_speed_curve": [],
+          "transmission": "direct",
+          "viscous_friction": 0.0
+        },
+        {
+          "acceleration": 0.0,
+          "actuation_program_id": null,
+          "binding_id": null,
+          "continuous_reference": "motor",
+          "continuous_torque_nm": null,
+          "continuous_torque_status": "missing",
+          "coulomb_friction": 0.0,
+          "duty_cycle": 1.0,
+          "efficiency": 0.7,
+          "effort_limit": null,
+          "joint": "j_left_upper_arm_left_forearm",
+          "lead_m": 0.0,
+          "linear_m_per_motor_rad": 0.0,
+          "motor": "motor_elbow",
+          "position_gain": null,
+          "pulley_pitch_diameter_m": 0.0,
+          "rated_torque_nm": null,
+          "rated_torque_status": "missing",
+          "ratio": 40.0,
+          "reflected_inertia": 0.0,
+          "series_damping": null,
+          "series_stiffness": null,
+          "speed_derating": 1.0,
+          "torque_speed_curve": [],
+          "transmission": "direct",
+          "viscous_friction": 0.0
+        }
+      ]
+    },
+    "requirement_records": []
+  },
+  "author": "mcp",
+  "content_sha256": "dbe21b4101735b15a2e318783025e3ff8d76c9bf8bd58fc8015a163e3ecf190e",
+  "created_utc": "2026-12-25T05:29:34+00:00",
+  "document_id": "basic_humanoid_envelope",
+  "notes": "",
+  "revision": 1,
+  "schema_version": "1.0",
+  "specification": null
+}

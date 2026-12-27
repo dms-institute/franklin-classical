@@ -1,0 +1,41 @@
+name: Submit or edit a classical hardware design
+description: Propose a new robot, drone, mechanism, care aid, or edit an existing design JSON/BOM.
+title: "[Design] "
+labels: ["design-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No firearms, firearm parts, weapons, or designs intended for military use.
+        Software is licensed under **Apache-2.0**; hardware designs and BOMs under **CERN-OHL-P-2.0**.
+  - type: input
+    id: design_id
+    attributes:
+      label: Design slug
+      placeholder: e.g., wren-4-v0-6 or library-arm-v2
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What does this design or edit do?
+    validations:
+      required: true
+  - type: dropdown
+    id: validation_level
+    attributes:
+      label: Current evidence level
+      options:
+        - CAD / simulation prototype only (physical_validation = false)
+        - Physical build / bench test evidence attached
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Licensing & policy confirmation
+      options:
+        - label: I have permission to share these files under Apache-2.0 (code) and CERN-OHL-P-2.0 (hardware designs/BOMs).
+          required: true
+        - label: This design is civilian/non-weapons and contains no private or export-controlled material.
+          required: true

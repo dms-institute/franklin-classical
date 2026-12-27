@@ -1,0 +1,224 @@
+{
+  "schema": "physide.hwr.v0.1",
+  "title": "Franklin Classical Hardware Repository (WIP)",
+  "license": {
+    "software": "Apache-2.0",
+    "hardware": "CERN-OHL-P-2.0"
+  },
+  "designs": [
+    {
+      "id": "basic-humanoid-envelope",
+      "title": "Basic Humanoid Envelope",
+      "summary": "Franklin classical hardware design (basic_humanoid_envelope.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/basic_humanoid_envelope.json",
+      "bytes": 126141,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "buyable-axis-kit",
+      "title": "Buyable Axis Kit",
+      "summary": "Franklin classical hardware design (buyable_axis_kit.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/buyable_axis_kit.json",
+      "bytes": 34637,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "care-fork",
+      "title": "Franklin Care Thumb-Operated Fork (Comparison Set)",
+      "summary": "Franklin classical hardware design (care_fork.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/care_fork.json",
+      "bytes": 1057,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "care-stabilizer",
+      "title": "Franklin Care Bowl & Cup Stabilizer (Comparison Set)",
+      "summary": "Franklin classical hardware design (care_stabilizer.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/care_stabilizer.json",
+      "bytes": 897,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "fh1-humanoid",
+      "title": "Fh1 Humanoid",
+      "summary": "Franklin classical hardware design (fh1_humanoid.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/fh1_humanoid.json",
+      "bytes": 255910,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "library-arm",
+      "title": "Library Arm",
+      "summary": "Franklin classical hardware design (library_arm.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/library_arm.json",
+      "bytes": 28868,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "library-driven-pivot",
+      "title": "Library Driven Pivot",
+      "summary": "Franklin classical hardware design (library_driven_pivot.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/library_driven_pivot.json",
+      "bytes": 21937,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "library-linear-axis",
+      "title": "Library Linear Axis",
+      "summary": "Franklin classical hardware design (library_linear_axis.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/library_linear_axis.json",
+      "bytes": 65771,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "library-wrist",
+      "title": "Library Wrist",
+      "summary": "Franklin classical hardware design (library_wrist.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/library_wrist.json",
+      "bytes": 92910,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "limit-humanoid-envelope",
+      "title": "Limit Humanoid Envelope",
+      "summary": "Franklin classical hardware design (limit_humanoid_envelope.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/limit_humanoid_envelope.json",
+      "bytes": 428296,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "physide-chassis",
+      "title": "Physide Chassis",
+      "summary": "Franklin classical hardware design (physide-chassis.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/physide-chassis.json",
+      "bytes": 96385,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "physide-leg",
+      "title": "Physide Leg",
+      "summary": "Franklin classical hardware design (physide-leg.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/physide-leg.json",
+      "bytes": 19093,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "physide-power",
+      "title": "Physide Power",
+      "summary": "Franklin classical hardware design (physide-power.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/physide-power.json",
+      "bytes": 15637,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "physide-quadruped",
+      "title": "Physide Quadruped",
+      "summary": "Franklin classical hardware design (physide-quadruped.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/physide-quadruped.json",
+      "bytes": 66459,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "wren-4-v0.5",
+      "title": "Wren 4 V0.5",
+      "summary": "Multi-file hardware design package (BOM.csv, README.md, build.py)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/wren-4-v0.5/README.md",
+      "files": [
+        "BOM.csv",
+        "README.md",
+        "build.py"
+      ],
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    }
+  ]
+}
