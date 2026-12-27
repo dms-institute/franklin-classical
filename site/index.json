@@ -7,6 +7,20 @@
   },
   "designs": [
     {
+      "id": "actuator-bench-v0.1",
+      "title": "Actuator Bench V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/actuator-bench-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
       "id": "basic-humanoid-envelope",
       "title": "Basic Humanoid Envelope",
       "summary": "Franklin classical hardware design (basic_humanoid_envelope.json)",
@@ -63,6 +77,62 @@
       }
     },
     {
+      "id": "centaur-v0.1",
+      "title": "Centaur V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/centaur-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "compact-hover-wiring-draft",
+      "title": "Compact Hover Wiring Draft",
+      "summary": "Franklin classical hardware design (compact_hover_wiring_draft.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/compact_hover_wiring_draft.json",
+      "bytes": 451071,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "compact-quadcopter-canopy-and-harness",
+      "title": "Compact Quadcopter Canopy And Harness",
+      "summary": "Franklin classical hardware design (compact_quadcopter_canopy_and_harness.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/compact_quadcopter_canopy_and_harness.json",
+      "bytes": 560414,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "dog-with-arm-v0.1",
+      "title": "Dog With Arm V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/dog-with-arm-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
       "id": "fh1-humanoid",
       "title": "Fh1 Humanoid",
       "summary": "Franklin classical hardware design (fh1_humanoid.json)",
@@ -71,6 +141,34 @@
       "author": "Dynamical Motif Systems Institute (DMSI)",
       "source_path": "../designs/fh1_humanoid.json",
       "bytes": 255910,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "humanoid-v0.1",
+      "title": "Humanoid V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/humanoid-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "indoor-hover-quadcopter-reference",
+      "title": "Indoor Hover Quadcopter Reference",
+      "summary": "Franklin classical hardware design (indoor_hover_quadcopter_reference.json)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/indoor_hover_quadcopter_reference.json",
+      "bytes": 380481,
       "license": {
         "software": "Apache-2.0",
         "hardware": "CERN-OHL-P-2.0"
@@ -203,18 +301,84 @@
       }
     },
     {
+      "id": "pinion-mini-p1",
+      "title": "Pinion Mini P1",
+      "summary": "PhysIDE assembly document (5 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/pinion-mini-p1/assembly.document.json",
+      "file_count": 5,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "pinion-mini-v0.1",
+      "title": "Pinion Mini V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/pinion-mini-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "shared-arm-v0.1",
+      "title": "Shared Arm V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/shared-arm-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "small-drone-v0.1",
+      "title": "Small Drone v0.1",
+      "summary": "Budget camera quadcopter",
+      "version": "0.1.0",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/small-drone-v0.1/device-manifest.json",
+      "file_count": 60,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "wheeled-dog-v0.1",
+      "title": "Wheeled Dog V0.1",
+      "summary": "PhysIDE assembly document (1 files)",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "source_path": "../designs/wheeled-dog-v0.1/assembly.document.json",
+      "file_count": 1,
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
       "id": "wren-4-v0.5",
       "title": "Wren 4 V0.5",
-      "summary": "Multi-file hardware design package (BOM.csv, README.md, build.py)",
+      "summary": "Multi-file hardware design package (3 files)",
       "version": "0.1.0-wip",
       "physical_validation": false,
       "author": "Dynamical Motif Systems Institute (DMSI)",
       "source_path": "../designs/wren-4-v0.5/README.md",
-      "files": [
-        "BOM.csv",
-        "README.md",
-        "build.py"
-      ],
+      "file_count": 3,
       "license": {
         "software": "Apache-2.0",
         "hardware": "CERN-OHL-P-2.0"

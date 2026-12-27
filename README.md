@@ -6,7 +6,7 @@
 Part of [PhysIDE](https://physide.org) and the
 [Dynamical Motif Systems Institute (DMSI)](https://dmsinstitute.org).
 
-## Included designs (15 entries in `designs/`)
+## Included designs (27 entries in `designs/`)
 
 All macro-scale hardware prototypes (quadcopters, arms, wrists, linear axes,
 quadrupeds, humanoids, and care aids) live in `designs/` for easy forking,
