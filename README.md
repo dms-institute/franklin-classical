@@ -6,6 +6,8 @@
 Part of [PhysIDE](https://physide.org) and the
 [Dynamical Motif Systems Institute (DMSI)](https://dmsinstitute.org).
 
+New contributors: see [START_HERE.md](START_HERE.md).
+
 ## Included designs (27 entries in `designs/`)
 
 All macro-scale hardware prototypes (quadcopters, arms, wrists, linear axes,
